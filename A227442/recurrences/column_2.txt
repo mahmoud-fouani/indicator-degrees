@@ -1,0 +1,7 @@
+# A227442 column 2: T(n,2) = sum_{i=1..3} c_i T(n-i,2) for n > 3
+# minimal DFA states m = 3; recurrence order L = 3 (minimal, by Berlekamp-Massey)
+# checked exactly for n = 4..8 (L + m + 2 terms), which proves it for all n
+# initial terms T(1..3,2):
+4,16,62
+# signature c_1..c_3:
+4,-2,6

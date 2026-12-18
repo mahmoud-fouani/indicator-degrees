@@ -5,7 +5,8 @@ This repository has machine-checked results on R. H. Hardin's OEIS family A227xx
 - [`NOTE.md`](NOTE.md): the write-up, covering results, proof ideas and open problems.
 - [`PROOFS.md`](PROOFS.md): full written proofs.
 - [`lean/IndicatorDegrees.lean`](lean/IndicatorDegrees.lean): Lean 4 formalization of Theorems 1–3. It has no `sorry` and only the standard axioms.
-- [`oeis-proofs/`](oeis-proofs/): proofs of nine empirical OEIS formulas (A227161, A227261, A227267, A227330, A227438, A227439, A227747, A227748, A227749).
+- [`A227442/`](A227442/): proved minimal linear recurrences for columns 1 to 5 of the table A227442 (orders 1, 3, 9, 48, 596), with the exact check and a comparison against all OEIS b-file terms.
+- [`oeis-proofs/`](oeis-proofs/): earlier one-off checks of nine empirical formulas from several unrelated Hardin tables. Superseded by the table-level folder above.
 - [`scripts/`](scripts/): the computations behind the conjectures and checks.
 
 ## Build the Lean proofs

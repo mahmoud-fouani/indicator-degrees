@@ -1,0 +1,7 @@
+# A227442 column 1: T(n,1) = sum_{i=1..1} c_i T(n-i,1) for n > 1
+# minimal DFA states m = 1; recurrence order L = 1 (minimal, by Berlekamp-Massey)
+# checked exactly for n = 2..4 (L + m + 2 terms), which proves it for all n
+# initial terms T(1..1,1):
+2
+# signature c_1..c_1:
+2
